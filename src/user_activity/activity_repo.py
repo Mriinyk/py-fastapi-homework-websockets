@@ -35,6 +35,8 @@ class UserActivityRepository(UserActivityRepoInterface):
                     "user_id": user_data.id,
                     "email": str(user_data.email),
                     "status": "offline",
+                    "connected_at": None,
+                    "disconnected_at": None,
                 }
             },
             upsert=True,
